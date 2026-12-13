@@ -300,7 +300,6 @@ Per the project's ethics plan, raw captures stay private and only hashed data ar
 | `outputs/raw/` (HAR captures, 349 MB) | Contains third-party cookies, tracker IDs and the crawl's exit IP address | `outputs/release/requests_release.csv` |
 | `outputs/processed/requests.csv` | The un-hashed request table: raw identifiers and full request URLs | The same table, hashed, in `outputs/release/` |
 | `.salt` | The private salt behind the hashes; sharing it would undo them | — |
-| `.venv/`, caches, interim working files | Not part of the deliverable | — |
 
 The raw captures can be made available privately upon request. Identifier values in the report's screenshots are blurred except for their first six characters.
 
