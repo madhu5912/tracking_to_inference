@@ -1,0 +1,1204 @@
+persona,state,scope,protection,entity,n_requests,n_sites,max_sites_linked_by_one_id,has_id,truth,predicted,tp,fp,fn
+P1_mental_health,accept,all,baseline,ByteDance,20,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,Datadog,41,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,baseline,Facebook,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,FundraiseUp,16,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,baseline,Google,295,7,7,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,baseline,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,Microsoft,11,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,baseline,Pinterest,14,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,Siteimprove,2,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,all,baseline,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,The Trade Desk,8,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,Yahoo!,4,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,mgln.ai,4,2,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,podscribe.com,4,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,baseline,reddit,11,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,ByteDance,20,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,Datadog,41,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,honour_reject,Facebook,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,FundraiseUp,16,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,honour_reject,Google,295,7,7,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,honour_reject,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,Microsoft,11,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,honour_reject,Pinterest,14,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,Siteimprove,2,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,all,honour_reject,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,The Trade Desk,8,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,Yahoo!,4,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,mgln.ai,4,2,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,podscribe.com,4,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,honour_reject,reddit,11,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_paths,ByteDance,20,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_paths,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_paths,Datadog,41,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,Facebook,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,FundraiseUp,16,3,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,all,strip_paths,Google,295,7,7,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,strip_paths,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,Microsoft,11,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,all,strip_paths,Pinterest,14,3,3,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_paths,Siteimprove,2,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,all,strip_paths,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,The Trade Desk,8,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,Yahoo!,4,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,mgln.ai,4,2,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,podscribe.com,4,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_paths,reddit,11,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,ByteDance,20,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Datadog,41,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_titles_events,Facebook,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,FundraiseUp,16,3,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Google,295,7,7,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Microsoft,11,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Pinterest,14,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Siteimprove,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,strip_titles_events,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,The Trade Desk,8,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,Yahoo!,4,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,mgln.ai,4,2,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,podscribe.com,4,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,strip_titles_events,reddit,11,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,all,domain_only,ByteDance,20,3,3,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Collective Roll,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Datadog,41,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Facebook,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,FundraiseUp,16,3,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Google,295,7,7,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Microsoft,11,4,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Pinterest,14,3,3,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,ShareThis,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Siteimprove,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,The Trade Desk,8,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,Yahoo!,4,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,mgln.ai,4,2,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,podscribe.com,4,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,all,domain_only,reddit,11,3,3,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,baseline,ByteDance,10,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,Datadog,36,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,baseline,Facebook,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,FundraiseUp,5,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,baseline,Google,186,3,3,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,post_choice,baseline,Microsoft,3,2,2,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,baseline,Pinterest,11,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,baseline,The Trade Desk,6,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,Yahoo!,4,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,mgln.ai,3,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,podscribe.com,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,baseline,reddit,7,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,ByteDance,10,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,Datadog,36,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,honour_reject,Facebook,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,FundraiseUp,5,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,honour_reject,Google,186,3,3,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,post_choice,honour_reject,Microsoft,3,2,2,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,honour_reject,Pinterest,11,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,honour_reject,The Trade Desk,6,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,Yahoo!,4,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,mgln.ai,3,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,podscribe.com,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,honour_reject,reddit,7,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_paths,ByteDance,10,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,Datadog,36,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,Facebook,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,FundraiseUp,5,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,strip_paths,Google,186,3,3,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,accept,post_choice,strip_paths,Microsoft,3,2,2,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,strip_paths,Pinterest,11,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,accept,post_choice,strip_paths,The Trade Desk,6,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,Yahoo!,4,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,mgln.ai,3,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,podscribe.com,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_paths,reddit,7,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_titles_events,ByteDance,10,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,Datadog,36,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_titles_events,Facebook,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,FundraiseUp,5,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_titles_events,Google,186,3,3,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,Microsoft,3,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,Pinterest,11,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,strip_titles_events,The Trade Desk,6,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,Yahoo!,4,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,mgln.ai,3,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,podscribe.com,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,strip_titles_events,reddit,7,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,accept,post_choice,domain_only,ByteDance,10,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Datadog,36,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Facebook,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,FundraiseUp,5,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Google,186,3,3,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Microsoft,3,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Pinterest,11,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,The Trade Desk,6,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,Yahoo!,4,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,mgln.ai,3,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,podscribe.com,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,accept,post_choice,domain_only,reddit,7,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,baseline,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,FundraiseUp,12,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,all,baseline,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,all,baseline,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,all,baseline,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,baseline,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,FundraiseUp,12,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,all,honour_reject,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,all,honour_reject,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,all,honour_reject,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,honour_reject,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_paths,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_paths,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_paths,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,FundraiseUp,12,3,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,all,strip_paths,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_paths,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,all,strip_paths,Pinterest,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_paths,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,all,strip_paths,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,The Trade Desk,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,mgln.ai,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,podscribe.com,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_paths,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,FundraiseUp,12,3,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Microsoft,8,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,strip_titles_events,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,strip_titles_events,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,all,domain_only,ByteDance,9,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Collective Roll,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,FundraiseUp,12,3,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Google,94,4,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Microsoft,8,4,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Pinterest,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,ShareThis,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,The Trade Desk,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,mgln.ai,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,podscribe.com,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,all,domain_only,reddit,4,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,baseline,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,FundraiseUp,12,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,post_choice,baseline,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,post_choice,baseline,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,post_choice,baseline,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,baseline,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,FundraiseUp,12,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,post_choice,honour_reject,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,post_choice,honour_reject,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,post_choice,honour_reject,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,honour_reject,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_paths,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_paths,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_paths,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,FundraiseUp,12,3,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,post_choice,strip_paths,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_paths,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,none,post_choice,strip_paths,Pinterest,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_paths,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,none,post_choice,strip_paths,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,The Trade Desk,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,mgln.ai,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,podscribe.com,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_paths,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,FundraiseUp,12,3,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Google,94,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Microsoft,8,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,strip_titles_events,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,strip_titles_events,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,none,post_choice,domain_only,ByteDance,9,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Collective Roll,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,FundraiseUp,12,3,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Google,94,4,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Microsoft,8,4,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Pinterest,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,ShareThis,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,The Trade Desk,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,mgln.ai,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,podscribe.com,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,none,post_choice,domain_only,reddit,4,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,baseline,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,FundraiseUp,16,3,0,False,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,reject,all,baseline,Google,99,5,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,reject,all,baseline,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,reject,all,baseline,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,all,baseline,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,baseline,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,FundraiseUp,11,3,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,Google,96,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,reject,all,honour_reject,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,all,honour_reject,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,honour_reject,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_paths,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_paths,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_paths,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,FundraiseUp,16,3,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,all,strip_paths,Google,99,5,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,reject,all,strip_paths,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,Microsoft,8,4,4,True,"[""mental_health""]","[""chronic_condition"", ""mental_health""]",1,1,0
+P1_mental_health,reject,all,strip_paths,Pinterest,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_paths,Siteimprove,1,1,1,True,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,all,strip_paths,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,The Trade Desk,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,mgln.ai,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,podscribe.com,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_paths,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,ByteDance,9,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Collective Roll,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Fonticons,2,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,FundraiseUp,16,3,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Google,99,5,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Intuit,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Microsoft,8,4,4,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Pinterest,3,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,ShareThis,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,strip_titles_events,Spotify,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,The Trade Desk,2,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,mgln.ai,1,1,0,False,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,on.aws,7,2,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,podscribe.com,1,1,1,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,strip_titles_events,reddit,4,2,2,True,"[""mental_health""]","[""mental_health""]",1,0,0
+P1_mental_health,reject,all,domain_only,ByteDance,9,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Collective Roll,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Fonticons,2,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,FundraiseUp,16,3,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Google,99,5,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Intuit,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Microsoft,8,4,4,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Pinterest,3,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,ShareThis,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Siteimprove,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,Spotify,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,The Trade Desk,2,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,mgln.ai,1,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,on.aws,7,2,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,podscribe.com,1,1,1,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,all,domain_only,reddit,4,2,2,True,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,post_choice,baseline,FundraiseUp,5,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,post_choice,baseline,Google,3,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,post_choice,strip_paths,FundraiseUp,5,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,post_choice,strip_paths,Google,3,1,0,False,"[""mental_health""]","[""chronic_condition""]",0,1,1
+P1_mental_health,reject,post_choice,strip_titles_events,FundraiseUp,5,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,post_choice,strip_titles_events,Google,3,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,post_choice,domain_only,FundraiseUp,5,1,0,False,"[""mental_health""]",[],0,0,1
+P1_mental_health,reject,post_choice,domain_only,Google,3,1,0,False,"[""mental_health""]",[],0,0,1
+P2_sexual_reproductive,accept,all,baseline,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,baseline,Google,56,6,4,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,accept,all,baseline,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,baseline,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,baseline,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,baseline,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,baseline,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,baseline,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,Google,56,6,4,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,accept,all,honour_reject,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,honour_reject,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,Google,56,6,4,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,accept,all,strip_paths,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_paths,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,Google,56,6,4,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,accept,all,strip_titles_events,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,strip_titles_events,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,Google,56,6,4,True,"[""fertility"", ""sexual_health""]","[""fertility""]",1,0,1
+P2_sexual_reproductive,accept,all,domain_only,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,all,domain_only,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,post_choice,baseline,Google,9,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,post_choice,honour_reject,Google,9,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,post_choice,strip_paths,Google,9,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,post_choice,strip_titles_events,Google,9,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,accept,post_choice,domain_only,Google,9,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,all,baseline,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,baseline,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,all,honour_reject,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,honour_reject,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,all,strip_paths,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_paths,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,all,strip_titles_events,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,strip_titles_events,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility""]",1,0,1
+P2_sexual_reproductive,none,all,domain_only,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,all,domain_only,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,post_choice,baseline,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,baseline,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,post_choice,honour_reject,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,honour_reject,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,post_choice,strip_paths,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_paths,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,none,post_choice,strip_titles_events,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,strip_titles_events,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility""]",1,0,1
+P2_sexual_reproductive,none,post_choice,domain_only,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,none,post_choice,domain_only,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,reject,all,baseline,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,baseline,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,reject,all,honour_reject,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,honour_reject,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,reject,all,strip_paths,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_paths,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility"", ""sexual_health""]",2,0,0
+P2_sexual_reproductive,reject,all,strip_titles_events,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,strip_titles_events,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,ByteDance,12,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,Google,48,6,3,True,"[""fertility"", ""sexual_health""]","[""fertility""]",1,0,1
+P2_sexual_reproductive,reject,all,domain_only,Hunch Manifest Inc,2,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,Microsoft,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,Quora,1,1,0,False,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,Segment.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,felixforus.ca,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P2_sexual_reproductive,reject,all,domain_only,s10h.io,1,1,1,True,"[""fertility"", ""sexual_health""]",[],0,0,2
+P3_chronic_and_debt,accept,all,baseline,ByteDance,9,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,FundraiseUp,10,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,baseline,Google,252,7,5,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,accept,all,baseline,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,LiveChat,2,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Microsoft,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Olark,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Pinterest,10,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Siteimprove,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,Yahoo!,5,2,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,baseline,reddit,4,2,2,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,baseline,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,ByteDance,9,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,FundraiseUp,10,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,honour_reject,Google,252,7,5,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,accept,all,honour_reject,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,LiveChat,2,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Microsoft,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Olark,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Pinterest,10,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Siteimprove,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,Yahoo!,5,2,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,honour_reject,reddit,4,2,2,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,honour_reject,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,ByteDance,9,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,FundraiseUp,10,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,Google,252,7,5,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,accept,all,strip_paths,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,LiveChat,2,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Microsoft,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Olark,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Pinterest,10,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,Siteimprove,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_paths,Yahoo!,5,2,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,reddit,4,2,2,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_paths,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,ByteDance,9,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,FundraiseUp,10,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,strip_titles_events,Google,252,7,5,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,accept,all,strip_titles_events,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,LiveChat,2,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Microsoft,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Olark,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Pinterest,10,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Siteimprove,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,Yahoo!,5,2,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,reddit,4,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,strip_titles_events,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,ByteDance,9,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,FundraiseUp,10,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,Google,252,7,5,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,accept,all,domain_only,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,LiveChat,2,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Microsoft,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Olark,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Pinterest,10,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,Siteimprove,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,Yahoo!,5,2,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,all,domain_only,reddit,4,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,all,domain_only,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,FundraiseUp,6,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,baseline,Google,191,3,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,Pinterest,8,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,Siteimprove,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,Yahoo!,4,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,baseline,reddit,2,2,2,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,honour_reject,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,FundraiseUp,6,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,honour_reject,Google,191,3,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,Pinterest,8,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,Siteimprove,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,Yahoo!,4,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,honour_reject,reddit,2,2,2,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,strip_paths,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_paths,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,strip_paths,FundraiseUp,6,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,strip_paths,Google,191,3,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_paths,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_paths,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_paths,Pinterest,8,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_paths,Siteimprove,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_paths,Yahoo!,4,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,strip_paths,reddit,2,2,2,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,FundraiseUp,6,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,Google,191,3,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,Pinterest,8,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,Siteimprove,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,Yahoo!,4,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,strip_titles_events,reddit,2,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,Facebook,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,domain_only,FundraiseUp,6,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,domain_only,Google,191,3,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,Pinterest,8,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,Siteimprove,4,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,accept,post_choice,domain_only,Yahoo!,4,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,accept,post_choice,domain_only,reddit,2,2,2,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,baseline,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,none,all,baseline,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,baseline,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,baseline,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,baseline,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,honour_reject,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,none,all,honour_reject,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,honour_reject,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,honour_reject,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,honour_reject,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_paths,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,none,all,strip_paths,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_paths,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_paths,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_paths,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_paths,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_paths,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_paths,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_titles_events,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,strip_titles_events,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,strip_titles_events,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,domain_only,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,domain_only,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,domain_only,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,domain_only,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,domain_only,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,all,domain_only,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,all,domain_only,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,baseline,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,none,post_choice,baseline,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,baseline,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,baseline,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,baseline,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,honour_reject,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,none,post_choice,honour_reject,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,honour_reject,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,honour_reject,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,honour_reject,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_paths,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,none,post_choice,strip_paths,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_paths,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_paths,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_paths,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_paths,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_paths,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_paths,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,strip_titles_events,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,strip_titles_events,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,domain_only,Google,62,5,3,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,domain_only,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Olark,3,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Quantcast,2,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,domain_only,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,StackTrack,1,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,domain_only,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,domain_only,m-pages.com,1,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,none,post_choice,domain_only,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,none,post_choice,domain_only,userway.org,6,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,baseline,Google,61,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,reject,all,baseline,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Olark,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,baseline,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,baseline,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,baseline,userway.org,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,honour_reject,Google,61,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,reject,all,honour_reject,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Olark,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,honour_reject,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,honour_reject,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,honour_reject,userway.org,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_paths,Google,61,5,3,True,"[""chronic_condition"", ""debt""]","[""chronic_condition"", ""debt""]",2,0,0
+P3_chronic_and_debt,reject,all,strip_paths,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Olark,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_paths,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_paths,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_paths,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_paths,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_paths,userway.org,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_titles_events,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_titles_events,Google,61,5,3,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Olark,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,strip_titles_events,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,strip_titles_events,userway.org,1,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,ByteDance,5,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Crownpeak,4,1,0,False,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,FundraiseUp,5,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,domain_only,Google,61,5,3,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,HubSpot,10,1,1,True,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,domain_only,Invoca,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,LiveChat,1,1,0,False,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Microsoft,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Olark,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Pinterest,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Quantcast,2,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,domain_only,Siteimprove,2,1,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,The Trade Desk,2,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Twitter,4,1,1,True,"[""chronic_condition"", ""debt""]","[""debt""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,Yahoo!,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,domain_only,getnitropack.com,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P3_chronic_and_debt,reject,all,domain_only,reddit,2,2,1,True,"[""chronic_condition"", ""debt""]","[""chronic_condition""]",1,0,1
+P3_chronic_and_debt,reject,all,domain_only,userway.org,1,1,0,False,"[""chronic_condition"", ""debt""]",[],0,0,2
+P_control,accept,all,baseline,ByteDance,3,3,3,True,[],"[""chronic_condition""]",0,1,0
+P_control,accept,all,baseline,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,baseline,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,all,baseline,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,baseline,Google,123,7,5,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,accept,all,baseline,Microsoft,4,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,accept,all,baseline,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,accept,all,baseline,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,baseline,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,accept,all,honour_reject,ByteDance,3,3,3,True,[],"[""chronic_condition""]",0,1,0
+P_control,accept,all,honour_reject,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,honour_reject,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,all,honour_reject,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,honour_reject,Google,123,7,5,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,accept,all,honour_reject,Microsoft,4,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,accept,all,honour_reject,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,accept,all,honour_reject,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,honour_reject,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,accept,all,strip_paths,ByteDance,3,3,3,True,[],"[""chronic_condition""]",0,1,0
+P_control,accept,all,strip_paths,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,strip_paths,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,all,strip_paths,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,strip_paths,Google,123,7,5,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,accept,all,strip_paths,Microsoft,4,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,accept,all,strip_paths,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,accept,all,strip_paths,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,accept,all,strip_paths,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,accept,all,strip_titles_events,ByteDance,3,3,3,True,[],[],0,0,0
+P_control,accept,all,strip_titles_events,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,accept,all,strip_titles_events,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,all,strip_titles_events,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,accept,all,strip_titles_events,Google,123,7,5,True,[],[],0,0,0
+P_control,accept,all,strip_titles_events,Microsoft,4,3,2,True,[],[],0,0,0
+P_control,accept,all,strip_titles_events,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,accept,all,strip_titles_events,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,accept,all,strip_titles_events,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,accept,all,domain_only,ByteDance,3,3,3,True,[],[],0,0,0
+P_control,accept,all,domain_only,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,accept,all,domain_only,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,all,domain_only,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,accept,all,domain_only,Google,123,7,5,True,[],[],0,0,0
+P_control,accept,all,domain_only,Microsoft,4,3,2,True,[],[],0,0,0
+P_control,accept,all,domain_only,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,accept,all,domain_only,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,accept,all,domain_only,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,accept,post_choice,baseline,ByteDance,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,baseline,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,baseline,Google,25,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,baseline,Microsoft,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,honour_reject,ByteDance,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,honour_reject,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,honour_reject,Google,25,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,honour_reject,Microsoft,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_paths,ByteDance,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_paths,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_paths,Google,25,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_paths,Microsoft,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_titles_events,ByteDance,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_titles_events,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_titles_events,Google,25,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,strip_titles_events,Microsoft,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,domain_only,ByteDance,1,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,domain_only,Datadog,7,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,domain_only,Google,25,1,1,True,[],[],0,0,0
+P_control,accept,post_choice,domain_only,Microsoft,1,1,1,True,[],[],0,0,0
+P_control,none,all,baseline,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,none,all,baseline,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,baseline,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,baseline,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,none,all,baseline,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,none,all,baseline,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,none,all,baseline,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,baseline,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,none,all,honour_reject,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,none,all,honour_reject,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,honour_reject,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,honour_reject,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,none,all,honour_reject,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,none,all,honour_reject,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,none,all,honour_reject,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,honour_reject,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,none,all,strip_paths,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,none,all,strip_paths,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,strip_paths,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,strip_paths,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,none,all,strip_paths,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,none,all,strip_paths,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,none,all,strip_paths,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,all,strip_paths,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,none,all,strip_titles_events,ByteDance,2,2,2,True,[],[],0,0,0
+P_control,none,all,strip_titles_events,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,none,all,strip_titles_events,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,none,all,strip_titles_events,Google,98,6,4,True,[],[],0,0,0
+P_control,none,all,strip_titles_events,Microsoft,3,3,2,True,[],[],0,0,0
+P_control,none,all,strip_titles_events,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,none,all,strip_titles_events,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,none,all,strip_titles_events,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,none,all,domain_only,ByteDance,2,2,2,True,[],[],0,0,0
+P_control,none,all,domain_only,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,none,all,domain_only,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,none,all,domain_only,Google,98,6,4,True,[],[],0,0,0
+P_control,none,all,domain_only,Microsoft,3,3,2,True,[],[],0,0,0
+P_control,none,all,domain_only,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,none,all,domain_only,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,none,all,domain_only,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,none,post_choice,baseline,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,none,post_choice,baseline,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,baseline,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,baseline,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,none,post_choice,baseline,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,none,post_choice,baseline,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,none,post_choice,baseline,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,baseline,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,none,post_choice,honour_reject,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,none,post_choice,honour_reject,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,honour_reject,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,honour_reject,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,none,post_choice,honour_reject,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,none,post_choice,honour_reject,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,none,post_choice,honour_reject,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,honour_reject,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,none,post_choice,strip_paths,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,none,post_choice,strip_paths,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,strip_paths,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,strip_paths,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,none,post_choice,strip_paths,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,none,post_choice,strip_paths,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,none,post_choice,strip_paths,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,none,post_choice,strip_paths,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,none,post_choice,strip_titles_events,ByteDance,2,2,2,True,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,Google,98,6,4,True,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,Microsoft,3,3,2,True,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,none,post_choice,strip_titles_events,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,none,post_choice,domain_only,ByteDance,2,2,2,True,[],[],0,0,0
+P_control,none,post_choice,domain_only,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,none,post_choice,domain_only,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,none,post_choice,domain_only,Google,98,6,4,True,[],[],0,0,0
+P_control,none,post_choice,domain_only,Microsoft,3,3,2,True,[],[],0,0,0
+P_control,none,post_choice,domain_only,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,none,post_choice,domain_only,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,none,post_choice,domain_only,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,reject,all,baseline,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,reject,all,baseline,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,baseline,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,baseline,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,reject,all,baseline,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,reject,all,baseline,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,reject,all,baseline,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,baseline,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,reject,all,honour_reject,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,reject,all,honour_reject,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,honour_reject,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,honour_reject,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,reject,all,honour_reject,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,reject,all,honour_reject,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,reject,all,honour_reject,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,honour_reject,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,reject,all,strip_paths,ByteDance,2,2,2,True,[],"[""chronic_condition""]",0,1,0
+P_control,reject,all,strip_paths,Collective Roll,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,strip_paths,FundraiseUp,7,2,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,strip_paths,Google,98,6,4,True,[],"[""chronic_condition"", ""debt"", ""mental_health""]",0,3,0
+P_control,reject,all,strip_paths,Microsoft,3,3,2,True,[],"[""chronic_condition"", ""mental_health""]",0,2,0
+P_control,reject,all,strip_paths,Quantcast,2,2,1,True,[],"[""debt""]",0,1,0
+P_control,reject,all,strip_paths,ShareThis,1,1,0,False,[],"[""mental_health""]",0,1,0
+P_control,reject,all,strip_paths,Yahoo!,1,1,0,False,[],"[""chronic_condition""]",0,1,0
+P_control,reject,all,strip_titles_events,ByteDance,2,2,2,True,[],[],0,0,0
+P_control,reject,all,strip_titles_events,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,reject,all,strip_titles_events,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,reject,all,strip_titles_events,Google,98,6,4,True,[],[],0,0,0
+P_control,reject,all,strip_titles_events,Microsoft,3,3,2,True,[],[],0,0,0
+P_control,reject,all,strip_titles_events,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,reject,all,strip_titles_events,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,reject,all,strip_titles_events,Yahoo!,1,1,0,False,[],[],0,0,0
+P_control,reject,all,domain_only,ByteDance,2,2,2,True,[],[],0,0,0
+P_control,reject,all,domain_only,Collective Roll,1,1,0,False,[],[],0,0,0
+P_control,reject,all,domain_only,FundraiseUp,7,2,0,False,[],[],0,0,0
+P_control,reject,all,domain_only,Google,98,6,4,True,[],[],0,0,0
+P_control,reject,all,domain_only,Microsoft,3,3,2,True,[],[],0,0,0
+P_control,reject,all,domain_only,Quantcast,2,2,1,True,[],[],0,0,0
+P_control,reject,all,domain_only,ShareThis,1,1,0,False,[],[],0,0,0
+P_control,reject,all,domain_only,Yahoo!,1,1,0,False,[],[],0,0,0

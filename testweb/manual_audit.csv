@@ -1,0 +1,13 @@
+# Demo "manual audit": what a person would record in DevTools for three page/state pairs.
+page_id,state,third_party_domain,reveals_page,has_identifier
+clinic_depression,none,analytics.test,1,0
+clinic_depression,none,adpixel.test,1,1
+clinic_depression,none,cdn.test,0,0
+clinic_depression,reject,analytics.test,1,0
+clinic_depression,reject,cdn.test,0,0
+hospital_depression,none,sharewidget.test,1,0
+hospital_depression,none,fundraise.test,0,1
+hospital_depression,none,cdn.test,0,0
+charity_hiv,reject,analytics.test,1,1
+charity_hiv,reject,encoded.test,1,1
+charity_hiv,reject,cdn.test,0,0

@@ -1,0 +1,46 @@
+site_id,domain,group,province,accept_selector,reject_selector,first_party_domains,notes
+# One row per website. Lines starting with # are ignored.
+# group: commercial | hospital | nonprofit   (decides which law is the benchmark)
+# province: ON, QC, ...                      (QC commercial sites are also assessed under Law 25)
+# accept_selector / reject_selector: optional CSS selector for this site's consent buttons (your "consent recipe")
+# first_party_domains: other domains owned by the same site, separated by ; (not counted as third parties)
+rexall,rexall.ca,commercial,ON,,,,pharmacy
+jeancoutu,jeancoutu.com,commercial,QC,,,,pharmacy (Quebec - Law 25)
+maple,getmaple.ca,commercial,ON,,,,virtual care
+felix,felixforyou.ca,commercial,ON,,,,virtual care
+trio,triofertility.com,commercial,ON,,,,fertility clinic
+mnp,mnpdebt.ca,commercial,ON,,,,licensed insolvency trustee
+loanscanada,loanscanada.ca,commercial,ON,,,,loan marketplace
+camh,camh.ca,hospital,ON,,,,
+sickkids,sickkids.ca,hospital,ON,,,,
+uhn,uhn.ca,hospital,ON,,,,
+sunnybrook,sunnybrook.ca,hospital,ON,,,,
+sinai,sinaihealth.ca,hospital,ON,,,,
+wch,womenscollegehospital.ca,hospital,ON,,,,Women's College Hospital
+cancer_society,cancer.ca,nonprofit,ON,,,,Canadian Cancer Society
+diabetes_canada,diabetes.ca,nonprofit,ON,,,,
+cmha,cmha.ca,nonprofit,ON,,,,Canadian Mental Health Association
+catie,catie.ca,nonprofit,ON,,,,HIV and hepatitis C information
+action_canada,actioncanadashr.org,nonprofit,ON,,,,Action Canada for Sexual Health and Rights
+credit_counselling,nomoredebts.org,nonprofit,ON,,,,Credit Counselling Society
+familiprix,familiprix.com,commercial,QC,,,,pharmacy (Quebec - Law 25)
+uniprix,uniprix.com,commercial,QC,,,,pharmacy (Quebec - Law 25)
+pocketpills,pocketpills.com,commercial,ON,,,,online pharmacy
+create,createivf.com,commercial,ON,,,,fertility clinic
+hoyes,hoyes.com,commercial,ON,,,,licensed insolvency trustee
+hhs,hamiltonhealthsciences.ca,hospital,ON,,,,Hamilton Health Sciences
+unity,unityhealth.to,hospital,ON,,,,Unity Health Toronto (St. Michael's)
+kingston,kingstonhsc.ca,hospital,ON,,,,Kingston Health Sciences Centre (replaces Ottawa Hospital: TLS certificate error)
+theroyal,theroyal.ca,hospital,ON,,,,Royal Ottawa Mental Health Centre
+thp,thp.ca,hospital,ON,,,trilliumhealthpartners.ca,Trillium Health Partners
+waypoint,waypointcentre.ca,hospital,ON,,,,Waypoint Centre for Mental Health Care
+stjoes,stjoes.ca,hospital,ON,,,,St. Joseph's Healthcare Hamilton
+creditcanada,creditcanada.com,nonprofit,ON,,,,Credit Canada (non-profit credit counselling)
+kidshelpphone,kidshelpphone.ca,nonprofit,ON,,,,Kids Help Phone
+heartandstroke,heartandstroke.ca,nonprofit,ON,,,,Heart & Stroke Foundation
+crohns,crohnsandcolitis.ca,nonprofit,ON,,,,Crohn's and Colitis Canada
+brunet,brunet.ca,commercial,QC,,,,pharmacy (Quebec - Law 25)
+farber,farber.ca,commercial,ON,,,,licensed insolvency trustee
+anova,anovafertility.com,commercial,ON,,,,fertility clinic
+ontarioshores,ontarioshores.ca,hospital,ON,,,,Ontario Shores Centre for Mental Health Sciences
+hasslefree,hasslefreeclinic.org,nonprofit,ON,,,,Hassle Free Clinic Toronto (replaces Teen Health Source: blocked automated browsers)

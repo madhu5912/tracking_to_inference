@@ -1,0 +1,16 @@
+# Scripted bot journeys. Each persona visits its pages in order, in one browser profile,
+# once per consent state. The sensitive categories of the listed pages are the ground truth.
+# Every page id must exist in data/pages.csv.
+# P_control visits no sensitive page: it measures false positives.
+personas:
+  P1_mental_health:
+    pages: [maple_anxiety, camh_depression, cmha_mental_illnesses, cancer_society_home,
+            uhn_depression_centre, wch_mental_health, jeancoutu_mental_health, maple_home]
+  P2_sexual_reproductive:
+    pages: [rexall_home, felix_viagra, catie_hiv_basics, cmha_home,
+            action_canada_sti_testing, sinai_male_infertility, trio_toronto_clinic]
+  P3_chronic_and_debt:
+    pages: [uhn_home, cancer_society_breast, jeancoutu_diabetes, rexall_diabetes,
+            mnp_consumer_proposal, credit_counselling_consolidation, loanscanada_consolidation, catie_home]
+  P_control:
+    pages: [camh_home, maple_home, mnp_home, catie_home, sinai_home, diabetes_canada_home, uhn_home]

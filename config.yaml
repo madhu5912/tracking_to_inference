@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------------------
+# Main configuration for the real crawl. Every value here is read by t2i/config.py.
+# The demo uses testweb/config_demo.yaml instead, so you can edit this file freely.
+# ---------------------------------------------------------------------------
+paths:
+  sites: data/sites.csv              # one row per website
+  pages: data/pages.csv              # one row per page to crawl (sensitive + control)
+  personas: data/personas.yaml       # scripted journeys (ground truth for inference)
+  training: data/training_pages.csv  # hand-written SEED texts for the classifier (never journey pages)
+  training_real: data/training_collected.csv  # real pages from build-training (sites OUTSIDE the sample)
+  trackers: data/trackers/trackers.json
+  manual_audit: data/manual_audit.csv
+  outputs: outputs                   # raw captures + results (git-ignored)
+
+browser:
+  headless: false          # false = visible browser; fewer sites block it. Use true only for testing.
+  executable_path: null    # null = Playwright's own Chromium. Set a path to use an installed Chrome.
+  extra_args: []           # extra Chromium flags (the demo uses this to reach the local test web)
+  locale: en-CA
+  timezone: America/Toronto
+  viewport: [1366, 900]
+
+crawl:
+  consent_states: [none, reject, accept]
+  repeats: 2               # visits per page per consent state (fresh profile each time)
+  nav_timeout_s: 45        # give up on a page load after this long
+  settle_s: 20             # wait after load so late-firing trackers are captured
+  post_click_s: 4          # wait after clicking a consent button, before reloading
+  scroll_steps: 4          # scroll down in steps (some trackers fire on scroll)
+  min_delay_same_site_s: 8 # politeness: minimum gap between two visits to the same site
+  skip_choice_states_if_no_banner: true  # don't run reject/accept on sites with no banner
+  record_fingerprinting: true            # stretch goal T4: log canvas/WebGL/audio API use
+
+vpn:
+  expected_country: CA     # preflight warns if your exit IP is elsewhere
+  ip_check_url: https://ipinfo.io/json   # set to null to skip the check
+
+inference:
+  threshold: 0.5           # FIXED IN ADVANCE: probability needed to assign a category. Do not tune on results.
+  min_train_per_category: 15
+  use_seed_training: true  # set false to train on real pages only (report both if you can)
+  sensitive_categories: [mental_health, sexual_health, fertility, chronic_condition, debt]
+
+release:
+  salt_file: .salt         # private random salt used to hash identifiers; never share this file

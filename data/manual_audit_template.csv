@@ -1,0 +1,8 @@
+# Manual audit template. Copy to data/manual_audit.csv and fill in one block per page + consent state audited.
+# For each page + consent state you audit, open Chrome DevTools > Network, load the page the same way
+# the crawler does, and add ONE ROW PER THIRD-PARTY DOMAIN you see (including harmless ones).
+#   reveals_page   1 if the request contains the page's path, title or search term; else 0
+#   has_identifier 1 if it also carries a cookie/ID value that stays the same when you reload; else 0
+page_id,state,third_party_domain,reveals_page,has_identifier
+example_hospital_depression,none,sharethis.com,1,0
+example_hospital_depression,none,googletagmanager.com,0,0

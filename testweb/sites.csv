@@ -1,0 +1,7 @@
+site_id,domain,group,province,accept_selector,reject_selector,first_party_domains,notes
+clinic,clinic.test,commercial,ON,,,,OneTrust-style banner
+pharmacy,pharmacy.test,commercial,QC,,,,French text banner; compliant by design
+hospital,hospital.test,hospital,ON,,,,no banner
+charity,charity.test,nonprofit,ON,,,,ignores Reject by design
+lender,lender.test,commercial,ON,,,,banner with no Reject button
+news,news.test,commercial,ON,,,,control pages only

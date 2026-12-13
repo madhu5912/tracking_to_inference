@@ -1,0 +1,36 @@
+# Configuration for `python -m t2i demo`: crawls the local test web in testweb/server.py.
+# Short waits and a headless browser, because nothing here touches the internet.
+paths:
+  sites: sites.csv
+  pages: pages.csv
+  personas: personas.yaml
+  training: ../data/training_pages.csv
+  trackers: ../data/trackers/trackers.json
+  manual_audit: manual_audit.csv
+  outputs: ../outputs_demo
+browser:
+  headless: true
+  executable_path: null
+  extra_args: ["--host-resolver-rules=MAP *.test 127.0.0.1"]   # send every *.test host to this machine
+  locale: en-CA
+  timezone: America/Toronto
+  viewport: [1366, 900]
+crawl:
+  consent_states: [none, reject, accept]
+  repeats: 2
+  nav_timeout_s: 15
+  settle_s: 1.5
+  post_click_s: 0.6
+  scroll_steps: 2
+  min_delay_same_site_s: 0
+  skip_choice_states_if_no_banner: true
+  record_fingerprinting: true
+vpn:
+  expected_country: CA
+  ip_check_url: null        # no network check in the demo
+inference:
+  threshold: 0.5
+  min_train_per_category: 15
+  sensitive_categories: [mental_health, sexual_health, fertility, chronic_condition, debt]
+release:
+  salt_file: .salt

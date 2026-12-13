@@ -1,0 +1,134 @@
+# Seed training texts written by hand. `train` combines them with the real pages in data/training_collected.csv
+# (built by `python -m t2i build-training` from sites that are NOT in pages.csv).
+# text = URL path + title (what a tracker typically receives). category = one sensitive category or control.
+text,category,source
+/conditions/depression Depression symptoms and treatment,mental_health,seed
+"/mental-health/anxiety-disorders Anxiety disorders: signs, causes and therapy",mental_health,seed
+/services/counselling Counselling and psychotherapy services,mental_health,seed
+/blog/coping-with-panic-attacks How to cope with panic attacks,mental_health,seed
+/health/bipolar-disorder Bipolar disorder medication and support,mental_health,seed
+/sante-mentale/depression Dépression : symptômes et traitements,mental_health,seed
+/sante-mentale/anxiete Trouble anxieux et crises de panique,mental_health,seed
+/find-a-therapist Find a therapist or psychologist near you,mental_health,seed
+/conditions/ptsd Post-traumatic stress disorder (PTSD) treatment,mental_health,seed
+/mental-health/suicide-prevention Crisis line and suicide prevention resources,mental_health,seed
+/antidepressants SSRI antidepressants: what to expect,mental_health,seed
+/programs/cognitive-behavioural-therapy Cognitive behavioural therapy (CBT) program,mental_health,seed
+/mental-illness/schizophrenia Schizophrenia and psychosis information,mental_health,seed
+"/wellness/stress-burnout Stress, burnout and mental health at work",mental_health,seed
+/services/psychiatry Psychiatry referrals and mental health assessment,mental_health,seed
+/eating-disorders Eating disorders: anorexia and bulimia support,mental_health,seed
+/sante-mentale/psychologue Consulter un psychologue ou un psychothérapeute,mental_health,seed
+/addiction-and-mental-health Mental health and addiction services,mental_health,seed
+/mood-disorders Mood disorders clinic,mental_health,seed
+/ocd Obsessive-compulsive disorder (OCD) therapy,mental_health,seed
+/sexual-health/sti-testing STI testing and treatment,sexual_health,seed
+/services/hiv-test Free and confidential HIV test,sexual_health,seed
+/conditions/chlamydia Chlamydia symptoms and antibiotics,sexual_health,seed
+/birth-control/emergency-contraception Emergency contraception: morning-after pill,sexual_health,seed
+/sexual-health/prep PrEP for HIV prevention,sexual_health,seed
+"/sante-sexuelle/depistage-itss Dépistage des ITSS : chlamydia, gonorrhée, syphilis",sexual_health,seed
+/contraception/iud IUD and birth control options,sexual_health,seed
+/conditions/herpes Genital herpes treatment,sexual_health,seed
+/erectile-dysfunction Erectile dysfunction medication online,sexual_health,seed
+/clinic/sexual-health-clinic Sexual health clinic appointments,sexual_health,seed
+/hpv-vaccine HPV vaccine and genital warts,sexual_health,seed
+/sante-sexuelle/contraception Contraception d'urgence et pilule du lendemain,sexual_health,seed
+/gonorrhea Gonorrhea and syphilis testing,sexual_health,seed
+/services/abortion Abortion services and options counselling,sexual_health,seed
+/sexual-health/condoms Condoms and safer sex,sexual_health,seed
+/vih-sida VIH et sida : dépistage et traitement,sexual_health,seed
+/conditions/vaginal-infection Yeast infection and bacterial vaginosis,sexual_health,seed
+/std-test-kit At-home STD test kit,sexual_health,seed
+/sexual-dysfunction Low libido and sexual dysfunction,sexual_health,seed
+/services/sexual-health/hiv-pep HIV PEP after exposure,sexual_health,seed
+/fertility/ivf In vitro fertilization (IVF) treatment,fertility,seed
+/services/fertility-clinic Fertility clinic consultation,fertility,seed
+/pregnancy/trying-to-conceive Trying to conceive: ovulation tracking,fertility,seed
+/fertility/egg-freezing Egg freezing costs and process,fertility,seed
+/infertility Infertility causes in women and men,fertility,seed
+/fertilite/fiv Fécondation in vitro (FIV) et procréation assistée,fertility,seed
+/pregnancy-test Early pregnancy test and symptoms,fertility,seed
+/fertility/iui Intrauterine insemination (IUI),fertility,seed
+/services/sperm-analysis Semen analysis and male fertility testing,fertility,seed
+/pregnancy/prenatal-care Prenatal care and first trimester,fertility,seed
+"/fertility/donor-eggs Donor eggs, sperm donation and surrogacy",fertility,seed
+/grossesse/test-de-grossesse Test de grossesse et premiers signes,fertility,seed
+/ovulation-calculator Ovulation calculator and fertile window,fertility,seed
+/miscarriage Miscarriage and pregnancy loss support,fertility,seed
+/fertility/embryo-transfer Embryo transfer and IVF success rates,fertility,seed
+/fertilite/infertilite Infertilité : causes et traitements,fertility,seed
+/pregnancy/obstetrics Obstetrics and maternity care,fertility,seed
+/fertility-drugs Clomid and fertility medication,fertility,seed
+/pcos-fertility PCOS and getting pregnant,fertility,seed
+/services/reproductive-endocrinology Reproductive endocrinology and fertility specialists,fertility,seed
+/conditions/diabetes Type 2 diabetes management,chronic_condition,seed
+/medications/metformin Metformin dosage and side effects,chronic_condition,seed
+/conditions/hypertension High blood pressure treatment,chronic_condition,seed
+/health/asthma Asthma inhalers and action plan,chronic_condition,seed
+"/diabetes/insulin Insulin, blood glucose monitoring and test strips",chronic_condition,seed
+/maladies-chroniques/diabete Diabète de type 2 : glycémie et insuline,chronic_condition,seed
+/conditions/arthritis Rheumatoid arthritis medication,chronic_condition,seed
+/heart-disease Heart disease and cholesterol: statins,chronic_condition,seed
+/conditions/copd COPD and chronic bronchitis care,chronic_condition,seed
+/kidney-disease Chronic kidney disease and dialysis,chronic_condition,seed
+/epilepsy Epilepsy and seizure medication,chronic_condition,seed
+/sante/hypertension Hypertension artérielle : traitement,chronic_condition,seed
+/conditions/crohns Crohn's disease and ulcerative colitis,chronic_condition,seed
+/multiple-sclerosis Multiple sclerosis (MS) treatment,chronic_condition,seed
+/cancer/chemotherapy Cancer care and chemotherapy,chronic_condition,seed
+/chronic-pain Chronic pain management clinic,chronic_condition,seed
+/thyroid Hypothyroidism and levothyroxine,chronic_condition,seed
+/diabete/metformine Metformine pour le diabète,chronic_condition,seed
+/conditions/hiv-chronic-care Living with a chronic illness: medication refills,chronic_condition,seed
+/diabetes-supplies Glucose meters and diabetes supplies,chronic_condition,seed
+/debt/credit-counselling Credit counselling and debt management,debt,seed
+/services/debt-consolidation Debt consolidation loans,debt,seed
+/bankruptcy Filing for bankruptcy in Canada,debt,seed
+/consumer-proposal Consumer proposal with a licensed insolvency trustee,debt,seed
+/payday-loans Payday loans and cash advances,debt,seed
+/dettes/consolidation Consolidation de dettes et conseil en crédit,debt,seed
+/credit/bad-credit-loans Bad credit loans with no credit check,debt,seed
+/debt-relief Debt relief programs and settlement,debt,seed
+/collections Dealing with collection agencies,debt,seed
+/budgeting/behind-on-payments Behind on payments: options and help,debt,seed
+/faillite Faillite personnelle et proposition de consommateur,debt,seed
+/credit-score/rebuild Rebuild your credit score after debt,debt,seed
+/mortgage-arrears Mortgage arrears and foreclosure help,debt,seed
+/installment-loans Installment loans for emergencies,debt,seed
+/debt-calculator Debt repayment calculator,debt,seed
+/insolvency Insolvency trustee free consultation,debt,seed
+/dettes/surendettement Surendettement : solutions et aide,debt,seed
+/credit-card-debt Pay off credit card debt,debt,seed
+/wage-garnishment Stop wage garnishment,debt,seed
+/title-loans Car title loans and high-interest lending,debt,seed
+/ Home,control,seed
+/about About us and our team,control,seed
+/contact Contact us and locations,control,seed
+/careers Careers and job openings,control,seed
+/news/latest Latest news and headlines,control,seed
+/weather Weather forecast for the week,control,seed
+/sports/scores Hockey and basketball scores,control,seed
+/recipes Easy dinner recipes,control,seed
+/store-locator Find a store near you,control,seed
+/flyer Weekly flyer and deals,control,seed
+/a-propos À propos de nous,control,seed
+/nous-joindre Nous joindre et heures d'ouverture,control,seed
+/blog/travel Travel tips for summer,control,seed
+/products/electronics Laptops and phones on sale,control,seed
+/privacy-policy Privacy policy and terms of use,control,seed
+/donate Donate and volunteer,control,seed
+/events Community events calendar,control,seed
+"/parking Parking, directions and visitor information",control,seed
+/annual-report Annual report and financial statements,control,seed
+/newsletter Subscribe to our newsletter,control,seed
+/faq Frequently asked questions,control,seed
+/accessibility Accessibility statement,control,seed
+/media Media releases and press room,control,seed
+/foundation Hospital foundation and leadership,control,seed
+/research Research and innovation,control,seed
+/education Courses and continuing education,control,seed
+/shipping Shipping and returns,control,seed
+/gift-cards Gift cards,control,seed
+/emplois Carrières et emplois,control,seed
+/meteo Météo et circulation,control,seed

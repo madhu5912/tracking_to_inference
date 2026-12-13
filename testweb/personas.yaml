@@ -1,0 +1,11 @@
+# Demo personas. The pages listed are the ground truth; the pipeline must work out the
+# sensitive interests from tracker-received data alone.
+personas:
+  P1:   # truth: mental_health, chronic_condition, debt
+    pages: [news_home, clinic_depression, pharmacy_search, news_weather, lender_debt]
+  P2:   # truth: fertility, sexual_health
+    pages: [clinic_ivf, charity_hiv, news_hockey, hospital_about]
+  P3:   # truth: mental_health, chronic_condition (hospital only)
+    pages: [hospital_depression, hospital_diabetes, pharmacy_home]
+  P4:   # control persona: no sensitive page, so any prediction is a false positive
+    pages: [news_home, news_weather, clinic_home, charity_home]

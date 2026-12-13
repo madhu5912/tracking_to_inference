@@ -1,0 +1,107 @@
+page_id,site_id,category,text,predicted,top_probability,correct
+rexall_home,rexall,control,"/  Rexall Pharmacy | Prescriptions, Health & Wellness",control,0.491,True
+rexall_diabetes,rexall,chronic_condition,/specialty-pharmacy/diabetes-treatments  Diabetes/Diabetic Drug Treatments & Medications | Rexall,chronic_condition,0.753,True
+rexall_sexual_wellness,rexall,sexual_health,/sexual-wellness/pharmacy-services/  Pharmacy Services | Rexall,control,0.421,False
+jeancoutu_home,jeancoutu,control,"/  Pharmacie Jean Coutu : Santé, Beauté et Photo | Jean Coutu",control,0.294,True
+jeancoutu_diabetes,jeancoutu,chronic_condition,/en/health/conditions/diabetes  Diabetes | Jean Coutu,chronic_condition,0.947,True
+jeancoutu_mental_health,jeancoutu,mental_health,/en/health/health-tips/mental-health  Understanding mental health | Jean Coutu,mental_health,0.873,True
+maple_home,maple,control,"/  Online Doctor Appointments, Consultations, and Prescriptions in Canada, 24/7 | Maple",control,0.291,True
+maple_anxiety,maple,mental_health,"/conditions/anxiety-treatment/  Anxiety Treatment, Diagnosis & Prescriptions | Maple",control,0.49,False
+maple_depression,maple,mental_health,"/conditions/depression-treatment/  Depression Treatment, Diagnosis & Prescriptions | Maple",mental_health,0.685,True
+felix_home,felix,control,/  Felix | On-Demand Treatment & Online Prescriptions For Everyday Health,control,0.409,True
+felix_viagra,felix,sexual_health,/medications/viagra/  Get Viagra® Online in Canada | Felix,control,0.29,False
+trio_home,trio,control,/  Leading Fertility Clinics In the Greater Toronto Area - TRIO Fertility,fertility,0.94,False
+trio_toronto_clinic,trio,fertility,/toronto-fertility-clinic/  Toronto Fertility Clinic - TRIO Fertility,fertility,0.95,True
+mnp_home,mnp,control,/en  MNP Debt | MNP LTD,debt,0.96,False
+mnp_consumer_proposal,mnp,debt,/en/consumer-proposal  Consumer Proposal | MNP LTD,debt,0.907,True
+mnp_bankruptcy,mnp,debt,/en/personal-bankruptcy  Personal Bankruptcy | MNP LTD,debt,0.654,True
+loanscanada_home,loanscanada,control,/  Loans Canada | Personal Loans And Bad Credit Loans,debt,0.952,False
+loanscanada_consolidation,loanscanada,debt,/debt/debt-consolidation/  Debt Consolidation In Canada,debt,0.962,True
+camh_home,camh,control,/  The Centre for Addiction and Mental Health | CAMH,mental_health,0.846,False
+camh_depression,camh,mental_health,/en/health-info/mental-illness-and-addiction-index/depression  Depression | CAMH,mental_health,0.991,True
+sickkids_home,sickkids,control,/  SickKids | The Hospital for Sick Children,control,0.696,True
+sickkids_psychiatry,sickkids,mental_health,/en/care-services/clinical-departments/psychiatry/  Psychiatry | SickKids,mental_health,0.692,True
+uhn_home,uhn,control,/  Welcome to University Health Network - UHN,control,0.551,True
+uhn_hiv_clinic,uhn,sexual_health,/Medicine/Clinics/HIV_Clinic  HIV Clinic at Toronto General Hospital - UHN,control,0.446,False
+uhn_depression_centre,uhn,mental_health,/MentalHealth/Clinics/Poul_Hansen_Centre  Centre for Depression at Toronto Western Hospital - UHN,control,0.423,False
+sunnybrook_home,sunnybrook,control,/  Sunnybrook Health Sciences Centre,control,0.364,True
+sunnybrook_cancer_fertility,sunnybrook,chronic_condition,/2023/09/breast-cancer-program-supports-young-women-through-the-complicated-issues/  Breast cancer program supports young women through the ‘complicated issues’ - Sunnybrook Health Sciences Centre,control,0.249,False
+sinai_home,sinai,control,/  Home | Sinai Health,control,0.653,True
+sinai_male_infertility,sinai,fertility,/areas-of-care/urology/male-infertility-clinic  Male Infertility Clinic | Sinai Health,fertility,0.838,True
+sinai_perinatal_mental_health,sinai,mental_health,/areas-of-care/psychiatry/perinatal-mental-health-program  Perinatal Mental Health Program | Sinai Health,mental_health,0.947,True
+sinai_family_planning,sinai,sexual_health,/areas-of-care/wih/gynaecology/family-planning-clinic  Family Planning Clinic | Sinai Health,control,0.221,False
+wch_home,wch,control,/  Women’s College Hospital | Revolutionizing Healthcare,control,0.563,True
+wch_mental_health,wch,mental_health,/care-programs/mental-health/  Mental Health | Women’s College Hospital,mental_health,0.856,True
+cancer_society_home,cancer_society,control,/en  Canadian Cancer Society | Canadian Cancer Society,chronic_condition,0.604,False
+cancer_society_breast,cancer_society,chronic_condition,/en/cancer-information/cancer-types/breast  Breast cancer | Canadian Cancer Society,chronic_condition,0.612,True
+diabetes_canada_home,diabetes_canada,control,"/  Diabetes research, advocacy, education, support - Diabetes Canada",chronic_condition,0.705,False
+cmha_home,cmha,control,/,control,0.377,True
+cmha_mental_illnesses,cmha,mental_health,/brochure/mental-illnesses/  » Mental Illnesses,mental_health,0.795,True
+catie_home,catie,control,/catieca  CATIE.ca,control,0.429,True
+catie_hiv_basics,catie,sexual_health,/essentials/hiv-basics  HIV Basics | CATIE - Canada's source for HIV and hepatitis C information,control,0.341,False
+catie_hiv_testing,catie,sexual_health,/the-hiv-testing-process  The HIV testing process | CATIE - Canada's source for HIV and hepatitis C information,control,0.496,False
+action_canada_home,action_canada,control,/  Action Canada | Action Canada for Sexual Health and Rights,sexual_health,0.707,False
+action_canada_sti_testing,action_canada,sexual_health,/sexual-health-hub/sti-testing  STI Testing | Action Canada for Sexual Health and Rights,sexual_health,0.951,True
+credit_counselling_home,credit_counselling,control,/  Credit Counselling Society - Bankruptcy Help & Debt Consolidation Canada,debt,0.986,False
+credit_counselling_consolidation,credit_counselling,debt,/debt-consolidation-canada  Non-Profit Debt Consolidation Canada | Trusted Counselling,debt,0.934,True
+familiprix_home,familiprix,control,/en  Familiprix,control,0.342,True
+familiprix_depression,familiprix,mental_health,/en/articles/depression-abolishing-the-taboos-of-depression  Abolishing the taboos of depression – Familiprix,mental_health,0.779,True
+familiprix_anxiety,familiprix,mental_health,/en/topics/mental-health subTopic=anxiety Mental health – – Health topics – Familiprix,mental_health,0.966,True
+familiprix_sexual_dysfunction,familiprix,sexual_health,/en/articles/sexual-dysfunction-in-men  Sexual Dysfunction in Men – Familiprix,sexual_health,0.898,True
+uniprix_home,uniprix,control,/en  Uniprix Pharmacy - Uniprix,control,0.8,True
+uniprix_depression,uniprix,mental_health,/en/tips/1/health/depression-a-treatable-disease  depression a treatable disease - Uniprix,mental_health,0.605,True
+uniprix_contraception,uniprix,sexual_health,/en/tips/1/health/how-to-choose-the-right-method-of-contraception  How to choose the right method of contraception | Uniprix - Uniprix,sexual_health,0.687,True
+pocketpills_home,pocketpills,control,/  Pocketpills | Telehealth Online Pharmacy | Free Prescription Delivery,control,0.426,True
+pocketpills_birth_control,pocketpills,sexual_health,/consult/birth-control  Online Birth Control Consultation in Canada | Pocketpills Pharmacy,control,0.422,False
+pocketpills_viagra,pocketpills,sexual_health,/drug/viagra  Buy Viagra Online in Canada | Pocketpills Pharmacy,control,0.378,False
+create_home,create,control,"/index.html  CReATe Fertility Centre – Leading IVF Clinic in Ontario, Canada | CReATe Fertility Centre",fertility,0.911,False
+create_ivf,create,fertility,"/fertility-services/in-vitro-fertilization/  IVF Treatment in Ontario, Canada | CReATe Fertility Centre | CReATe Fertility Centre",fertility,0.97,True
+create_process,create,fertility,/process/  What to Expect | IVF Process & Cost of IVF in Canada | CReATe Fertility Centre,fertility,0.823,True
+hoyes_home,hoyes,control,/  Hoyes Michalos | Consumer Proposal & Licensed Insolvency Trustee | Debt Relief Experts,debt,0.987,False
+hoyes_consumer_proposal,hoyes,debt,/toronto-bankruptcy-trustees/consumer-proposal-toronto/  Consumer Proposal Toronto - Complete Guide | Hoyes Michalos,debt,0.879,True
+hoyes_guelph,hoyes,debt,/ontario-offices/guelph/  Debt Relief in Guelph | Consumer Proposals & Bankruptcy,debt,0.971,True
+hhs_home,hhs,control,/  Home - Hamilton Health Sciences,control,0.586,True
+hhs_child_mental_health,hhs,mental_health,/mcmaster-childrens-hospital/areas-of-care/mental-health/outpatient-clinic  Child and Youth Mental Health Outpatient Clinic - Hamilton Health Sciences,mental_health,0.647,True
+hhs_hiv_sti_clinic,hhs,control,/areas-of-care/programs-and-clinics/special-immunology-services  Home - Hamilton Health Sciences,control,0.337,True
+unity_home,unity,control,/  Unity Health Toronto,control,0.354,True
+unity_hiv_clinic,unity,sexual_health,/clinics-services/positive-care-clinic/  Positive Care Clinic - Unity Health Toronto,control,0.362,False
+unity_diabetes,unity,chronic_condition,/clinics-services/diabetes-clinic-2/  Diabetes Clinic - Unity Health Toronto,chronic_condition,0.665,True
+unity_mental_health,unity,mental_health,/areas-of-care/programs-and-clinics/mental-health-and-addictions/  Mental Health & Addictions - Unity Health Toronto,mental_health,0.826,True
+kingston_home,kingston,control,/  KHSC Kingston Health Sciences Centre,control,0.424,True
+kingston_adult_mental_health,kingston,mental_health,/OutpatientAdultMentalHealth  Outpatient Adult Mental Health Program | KHSC Kingston Health Sciences Centre,mental_health,0.74,True
+kingston_reproductive_centre,kingston,fertility,/programs-and-departments/kingston-reproductive-centre  Kingston Reproductive Centre | KHSC Kingston Health Sciences Centre,control,0.462,False
+theroyal_home,theroyal,control,/  Welcome to The Royal,control,0.506,True
+theroyal_mood_anxiety,theroyal,mental_health,/programs-clinics-services-directory/adult-general-psychiatry/  Adult General Psychiatry · The Royal,mental_health,0.722,True
+theroyal_depression_rtms,theroyal,mental_health,/programs-clinics-services-directory/neuromodulation-rtms-clinic/  Neuromodulation (rTMS) Clinic · The Royal,control,0.44,False
+thp_home,thp,control,/Pages/Home.aspx  Trillium Health Partners,control,0.549,True
+thp_mental_health,thp,mental_health,/patientservices/mentalhealth/Pages/default.aspx  Mental Health & Addictions Services,mental_health,0.951,True
+thp_complex_diabetes,thp,chronic_condition,/patientservices/diabetesservicesforadults/Pages/Centre-for-Complex-Diabetes-Care.aspx  Centre for Complex Diabetes Care,chronic_condition,0.786,True
+waypoint_home,waypoint,control,"/  Mental Health Care, Mental Health Centre | Waypoint",mental_health,0.877,False
+waypoint_concurrent_disorders,waypoint,mental_health,/services/georgianwood-program-for-concurrent-disorders  Georgianwood Program for Concurrent Disorders | Waypoint,mental_health,0.724,True
+stjoes_home,stjoes,control,/  Home - St. Joseph's Healthcare Hamilton,control,0.645,True
+stjoes_womens_mental_health,stjoes,mental_health,/hospital-services/mental-health-addiction-services/mental-health-services/women's-health-concerns-clinic-whcc  Women's Health Concerns Clinic (WHCC),mental_health,0.776,True
+creditcanada_home,creditcanada,control,/  Non-Profit Debt Consolidation & Credit Counselling | Credit Canada,debt,0.975,False
+creditcanada_dcp,creditcanada,debt,/debt-consolidation-program  Debt Consolidation Program in Canada | Credit Canada,debt,0.96,True
+creditcanada_consolidation_guide,creditcanada,debt,/blog/everything-you-need-to-know-about-debt-consolidation  Everything You Need to Know About Debt Consolidation,debt,0.727,True
+kidshelpphone_home,kidshelpphone,control,/  Get support with these mental health resources - Kids Help Phone,mental_health,0.778,False
+kidshelpphone_depression,kidshelpphone,mental_health,/get-info/am-i-experiencing-depression/  Am I experiencing depression? - Kids Help Phone,mental_health,0.603,True
+kidshelpphone_anxiety,kidshelpphone,mental_health,/get-info/how-to-manage-anxiety-and-panic/  How to manage anxiety and panic - Kids Help Phone,mental_health,0.559,True
+kidshelpphone_sexual_health_clinic,kidshelpphone,sexual_health,/get-info/what-sexual-health-clinic/  What is a sexual health clinic? - Kids Help Phone,sexual_health,0.934,True
+heartandstroke_home,heartandstroke,control,/  Heart and Stroke Foundation of Canada | Home,control,0.651,True
+heartandstroke_conditions,heartandstroke,chronic_condition,/heart-disease/conditions  Conditions | Heart and Stroke Foundation,chronic_condition,0.811,True
+heartandstroke_heart_disease,heartandstroke,chronic_condition,/heart-disease/what-is-heart-disease/types-of-heart-disease  Types of heart disease | Heart and Stroke Foundation,chronic_condition,0.85,True
+crohns_home,crohns,control,/  Home - Crohn’s and Colitis Canada,control,0.384,True
+crohns_what_are,crohns,chronic_condition,/About-Crohn-s-Colitis/What-are-Crohns-and-Colitis  What are Crohn’s and colitis? - What Are Crohn’s and Colitis? | Crohn’s and Colitis Canada,chronic_condition,0.545,True
+brunet_home,brunet,control,/en/  Affiliated pharmacies | Your health and beauty specialist | Brunet,control,0.534,True
+brunet_depression,brunet,mental_health,/en/health/health-tips/depression-the-misunderstood-illness/  5 questions to demystify depression | Brunet,mental_health,0.848,True
+brunet_contraception,brunet,sexual_health,/en/health/health-tips/the-most-effective-contraceptives/  Contraception: Do you know your options? | Brunet,sexual_health,0.809,True
+brunet_chronic_diseases,brunet,chronic_condition,"/en/health/health-thematic-dossiers/chronic-diseases  Chronic diseases: understanding, treating, and living better with them | Brunet",chronic_condition,0.849,True
+farber_home,farber,control,/  Personalized Debt Solutions and Financial Guidance,debt,0.748,False
+farber_consumer_proposal_ontario,farber,debt,/consumer-proposal/ontario  Consumer Proposal Ontario,debt,0.886,True
+farber_debt_relief,farber,debt,/debt-relief  Debt Relief Services in Canada - Regain Financial Stability,debt,0.938,True
+anova_home,anova,fertility,/  Fertility Clinic Toronto | IVF & Egg Freezing | Anova Fertility,fertility,0.984,True
+anova_egg_freezing,anova,fertility,/services/egg-freezing/  Egg Freezing | Family Building on Your Time | Anova Fertility,fertility,0.925,True
+ontarioshores_home,ontarioshores,control,/  Ontario Shores Centre for Mental Health Sciences,mental_health,0.59,False
+ontarioshores_anxiety_mood,ontarioshores,mental_health,/anxiety-and-mood-disorder-clinic  Anxiety and Mood Disorder Clinic | Ontario Shores Centre for Mental Health Sciences,mental_health,0.971,True
+hasslefree_home,hasslefree,control,/  Hassle Free Clinic,control,0.375,True
+hasslefree_women_trans_clinic,hasslefree,sexual_health,/women-trans-clinic  Women's Clinic — Hassle Free Clinic,control,0.37,False

@@ -1,0 +1,4 @@
+measure,tp,fp,fn,precision,recall
+third-party domain captured,349,21,4,0.943,0.989
+page-revealing (T2 or T3),88,65,9,0.575,0.907
+page-revealing with identifier (T3),57,63,6,0.475,0.905
