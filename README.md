@@ -84,7 +84,7 @@ The values used for the reported results (all in `config.yaml`; full table in `d
 ### Documentation
 | Path | What it is | Derived from |
 |---|---|---|
-| `README.md` | This guide | To Reproduce the work |
+| `README.md` | This guide |  |
 | `docs/FRAMEWORK.pdf` | Measurement framework: scope and threat model, consent states, tier and identifier rules, metric formulas, what-if protections, NIST / LINDDUN / legal mapping, final-run parameters | Written by the team; fixed before the crawl |
 
 ### Inputs (`data/`)
